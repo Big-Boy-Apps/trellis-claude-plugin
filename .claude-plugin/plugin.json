@@ -1,0 +1,25 @@
+{
+  "name": "trellis-budget",
+  "displayName": "Trellis: Budget & Meal Plan",
+  "version": "1.0.0",
+  "description": "Read your Trellis budget, bank transactions and net worth, and manage your meal plan, pantry and shopping list from Claude.",
+  "author": {
+    "name": "Big Boy Apps LLC",
+    "url": "https://trelliss.app"
+  },
+  "homepage": "https://trelliss.app/connect",
+  "repository": "https://github.com/Big-Boy-Apps/trellis-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "budget",
+    "personal-finance",
+    "meal-planning",
+    "grocery",
+    "net-worth"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://trelliss.app/connect",
+  "supportUrl": "https://trelliss.app/faq",
+  "privacyPolicyUrl": "https://trelliss.app/privacy",
+  "termsOfServiceUrl": "https://trelliss.app/terms"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "big-boy-apps",
+  "description": "Plugins from Big Boy Apps LLC, the maker of the Trellis budgeting app.",
+  "owner": {
+    "name": "Big Boy Apps LLC",
+    "url": "https://trelliss.app"
+  },
+  "plugins": [
+    {
+      "name": "trellis-budget",
+      "source": "./",
+      "description": "Read your Trellis budget, bank transactions and net worth, and manage your meal plan, pantry and shopping list from Claude."
+    }
+  ]
+}

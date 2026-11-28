@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trellis": {
+      "type": "http",
+      "url": "https://mcp.trelliss.app/mcp"
+    }
+  }
+}
